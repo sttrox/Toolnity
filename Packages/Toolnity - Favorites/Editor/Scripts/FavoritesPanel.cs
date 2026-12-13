@@ -92,7 +92,7 @@ namespace Toolnity.Favorites
             foreach (var iObject in objects)
             {
                 var assetPath = AssetDatabase.GetAssetPath(iObject);
-                if (assetPath == "" || AssetDatabase.LoadAssetAtPath<Object>(assetPath).GetInstanceID() != iObject.GetInstanceID())
+                if (assetPath == "" || AssetDatabase.LoadAssetAtPath<Object>(assetPath) != iObject)
                 {
                     return;
                 }
